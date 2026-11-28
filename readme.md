@@ -26,6 +26,7 @@ This repository is part of my path toward becoming a Junior SOC Analyst. The goa
 | [001](phishing-investigations/case-001-phishing-alert.md) | Phishing Alert and Malicious Attachment Investigation | Phishing / Malware Triage | True Positive | Escalated to L2 |
 | [002](phishing-investigations/case-002-phishing-analysis.md) | Phishing Email Analysis with Header Review and Sandbox Detonation | Phishing / Malware Triage | True Positive | Block and remove recommended |
 | [003](phishing-investigations/case-003-greenholt-phish.md) | Phishing Email Investigation with Email Authentication and Attachment Analysis | Phishing / Malware Triage | True Positive | Block and remove recommended |
+| [004](windows-log-investigations/case-004-windows-initial-access-detection.md) | Windows Event Log Investigation of Initial Access via RDP, Phishing, and USB | Windows Log Analysis | True Positive | Containment and remediation recommended |
 
 ## How I Investigate
 
